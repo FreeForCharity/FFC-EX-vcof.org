@@ -13,7 +13,7 @@
 # The drift checker enforces that /security.txt stays in sync with this file.
 
 Contact: https://github.com/FreeForCharity/FFC-EX-vcof.org/security/advisories/new
-Expires: 2027-01-01T00:00:00.000Z
+Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://freeforcharity.github.io/FFC-EX-vcof.org/.well-known/security.txt
 Canonical: https://freeforcharity.github.io/FFC-EX-vcof.org/security.txt
